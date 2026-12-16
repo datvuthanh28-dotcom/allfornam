@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DÀNH RIÊNG CHO NAM</title>
+<link rel="icon" href="./assets/icon.svg">
+<link rel="stylesheet" href="./css/style.css">
+<script defer src="./data/questions.js"></script>
+<script defer src="./js/core.js"></script>
+<script defer src="./js/feedback.js"></script>
+<script defer src="./js/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<button id="hamb" aria-label="Mở chuyên đề" data-act="menu"></button>
+<button class="identity" data-act="home"><img src="./assets/icon.svg" width="40" height="40" alt=""><span>DÀNH RIÊNG CHO NAM<small>Ôn thi chuyên Tin · Thái Nguyên</small></span></button>
+<nav id="nav"></nav>
+<div id="tools"></div><span class="avatar">N</span>
+</div></header>
+<div id="alert" role="alert"></div>
+<div id="layout" class="wrap">
+<aside id="topics" aria-label="Chuyên đề"></aside><main id="content"></main>
+</div>
+<div id="veil" data-act="menu"></div>
+<dialog id="modal" aria-labelledby="dialogtitle"></dialog>
+<input hidden id="importFile" type="file" accept=".json,application/json">
+<div id="toast" role="status"></div>
+<noscript>Hãy bật JavaScript để làm bài.</noscript>
+</body></html>

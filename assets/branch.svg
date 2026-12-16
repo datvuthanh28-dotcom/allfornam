@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 312">
+<rect width="420" height="312" fill="#f4f8ff" rx="18"/>
+<defs><marker id="a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6" fill="#234675"/></marker></defs>
+<g fill="none" stroke="#234675" stroke-width="2" marker-end="url(#a)">
+<path d="M210 38V56"/><path d="M210 90V108"/><path d="M138 146H101V200"/><path d="M282 146H319V200"/><path d="M101 238V253H210V271"/><path d="M319 238V253H210V271"/></g>
+<g stroke="#2266cc" fill="#dcecff" stroke-width="1.6">
+<rect x="150" y="7" width="120" height="31" rx="16"/><rect x="150" y="272" width="120" height="31" rx="16"/>
+<path d="M160 57H275L260 90H145Z"/><path fill="#fff0bf" stroke="#bf7800" d="M210 109L282 146 210 183 138 146Z"/>
+<path fill="#cef8eb" stroke="#098163" d="M32 201H186L170 238H16Z"/><path d="M250 201H404L388 238H234Z"/></g>
+<g text-anchor="middle" font-family="Arial,sans-serif" font-size="17" font-weight="bold" fill="#112d53">
+<text x="210" y="28">Bắt đầu</text><text x="210" y="79">Nhập x</text><text x="210" y="152">x ≥ 5</text>
+<text x="71" y="170">Đúng</text><text x="346" y="170">Sai</text>
+<text x="101" y="225">Hiện “Đạt”</text><text x="319" y="225">Hiện “Ôn thêm”</text><text x="210" y="293">Kết thúc</text></g></svg>
